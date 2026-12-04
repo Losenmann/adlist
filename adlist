@@ -1,0 +1,34 @@
+# ^[0-9]{1,} |[ ]{1,}$
+# strm.yandex.ru
+0.0.0.0 strm.yandex.ru
+0.0.0.0 runtime.strm.yandex.ru
+0.0.0.0 strm-std-35.strm.yandex.net
+0.0.0.0 strm-std-34.strm.yandex.net
+0.0.0.0 strm-std-36.strm.yandex.net
+0.0.0.0 strm-std-41.strm.yandex.net
+0.0.0.0 strm-std-43.strm.yandex.net
+0.0.0.0 strm-mar-150.strm.yandex.net
+0.0.0.0 strm-mar-226.strm.yandex.net
+0.0.0.0 strm-m9-70.strm.yandex.net
+0.0.0.0 strm-m9-82.strm.yandex.net
+0.0.0.0 strm-m9-152.strm.yandex.net
+0.0.0.0 strm-m9-170.strm.yandex.net
+
+# adriver.ru
+0.0.0.0 mlb2.adriver.ru
+0.0.0.0 mlb3.adriver.ru
+0.0.0.0 mlb4.adriver.ru
+0.0.0.0 mlb5.adriver.ru
+0.0.0.0 mh6.adriver.ru
+0.0.0.0 mh8.adriver.ru
+0.0.0.0 selec1.adriver.ru
+0.0.0.0 servers1.adriver.ru
+0.0.0.0 servers2.adriver.ru
+0.0.0.0 servers3.adriver.ru
+0.0.0.0 servers4.adriver.ru
+0.0.0.0 servers5.adriver.ru
+0.0.0.0 
+# other
+0.0.0.0 s3.wi-fi.ru
+0.0.0.0 ds.serving-sys.ru
+0.0.0.0 cdn.targetads.io
