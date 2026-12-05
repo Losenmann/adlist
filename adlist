@@ -1,7 +1,7 @@
 # ^[0-9]{1,} |[ ]{1,}$
 
-#strm.yandex.ru
-#runtime.strm.yandex.ru
+strm.yandex.ru
+runtime.strm.yandex.ru
 strm-std-35.strm.yandex.net
 strm-std-34.strm.yandex.net
 strm-std-36.strm.yandex.net
@@ -15,27 +15,27 @@ strm-m9-152.strm.yandex.net
 strm-m9-170.strm.yandex.net
 
 # adriver.ru
-#mlb1.adriver.ru
-#mlb2.adriver.ru
-#mlb3.adriver.ru
-#mlb4.adriver.ru
-#mlb5.adriver.ru
-#mh6.adriver.ru
-#mh8.adriver.ru
-#selec1.adriver.ru
-#servers1.adriver.ru
-#servers2.adriver.ru
-#servers3.adriver.ru
-#servers4.adriver.ru
-#servers5.adriver.ru
-#servers6.adriver.ru
-#servers7.adriver.ru
-#servers8.adriver.ru
-#servers9.adriver.ru
-#servers10.adriver.ru
-#masterh6.adriver.ru
-#masterh7.adriver.ru
-#masterh8.adriver.ru
+mlb1.adriver.ru
+mlb2.adriver.ru
+mlb3.adriver.ru
+mlb4.adriver.ru
+mlb5.adriver.ru
+mh6.adriver.ru
+mh8.adriver.ru
+selec1.adriver.ru
+servers1.adriver.ru
+servers2.adriver.ru
+servers3.adriver.ru
+servers4.adriver.ru
+servers5.adriver.ru
+servers6.adriver.ru
+servers7.adriver.ru
+servers8.adriver.ru
+servers9.adriver.ru
+servers10.adriver.ru
+masterh6.adriver.ru
+masterh7.adriver.ru
+masterh8.adriver.ru
 # other
 s3.wi-fi.ru
 ds.serving-sys.ru
